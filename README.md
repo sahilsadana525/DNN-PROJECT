@@ -274,6 +274,5 @@ If you use this work, please cite:
 
 ---
 
-**Author:** Sagar Kumar Sadana, M.Tech (AI & Data Science), IIIT Bangalore
 
-This repository is for academic demonstration only and inherits the non-commercial licence terms of the models and dataset above.
+
